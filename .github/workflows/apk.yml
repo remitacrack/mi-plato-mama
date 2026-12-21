@@ -26,3 +26,11 @@ jobs:
           name: Mi plato mama v1.${{ github.run_number }}
           make_latest: true
           files: MiPlatoMama.apk
+      - run: |
+          git config user.name apk-bot
+          git config user.email apk-bot@users.noreply.github.com
+          git checkout --orphan apk
+          git rm -rf --cached . > /dev/null
+          git add -f MiPlatoMama.apk
+          git commit -m "APK"
+          git push -f origin apk
