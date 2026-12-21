@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "com.ivan.miplato"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.ivan.miplato.mama"
         minSdk = 26
